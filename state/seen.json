@@ -1748,6 +1748,28 @@
       "title": "Claude Code 2.1.333 released",
       "detected_at": "2026-12-01T16:00:27.235906Z",
       "post": "output/posts/2026-11-30-claude-code-2.1.333.md"
+    },
+    "tag:github.com,2008:Repository/937253475/v2.1.334": {
+      "id": "tag:github.com,2008:Repository/937253475/v2.1.334",
+      "source_key": "claude-code",
+      "product": "Claude Code",
+      "version": "2.1.334",
+      "source_published_at": "2026-12-01T22:12:28Z",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "title": "Claude Code 2.1.334 released",
+      "detected_at": "2026-12-02T21:36:57.530507Z",
+      "post": "output/posts/2026-12-01-claude-code-2.1.334.md"
+    },
+    "tag:github.com,2008:Repository/968197216/v0.72.0": {
+      "id": "tag:github.com,2008:Repository/968197216/v0.72.0",
+      "source_key": "gemini-cli",
+      "product": "Gemini CLI",
+      "version": "0.72.0",
+      "source_published_at": "2026-12-02T05:40:47Z",
+      "source_url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
+      "title": "Gemini CLI 0.72.0 released",
+      "detected_at": "2026-12-02T21:36:57.530507Z",
+      "post": "output/posts/2026-12-02-gemini-cli-0.72.0.md"
     }
   }
 }
